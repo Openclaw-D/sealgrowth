@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https: http://localhost:* http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SEAL LAB · 端侧 AI 研究与开发</title>
-<meta name="description" content="我们把小模型适配到真实芯片，协同调整模型、固件和硬件，测量设备在有限内存和功耗下能完成什么任务。">
-<meta property="og:title" content="SEAL LAB · 端侧 AI 研究与开发">
-<meta property="og:description" content="我们把小模型适配到真实芯片，协同调整模型、固件和硬件，测量设备在有限内存和功耗下能完成什么任务。">
+<title>SEAL LAB · AI for Science</title>
+<meta name="description" content="我们用 AI 推动科学发现，让研究团队能自己运行工具、检验结果、复现实验。SEAL LAB 以新加坡为基地，近期从工业设备和能在设备上独立运行的小模型做起。">
+<meta property="og:title" content="SEAL LAB · AI for Science">
+<meta property="og:description" content="我们用 AI 推动科学发现，让研究团队能自己运行工具、检验结果、复现实验。SEAL LAB 以新加坡为基地，近期从工业设备和能在设备上独立运行的小模型做起。">
 <meta property="og:image" content="https://openclaw-d.github.io/sealgrowth/assets/seal-mark-512.png">
 <meta property="og:url" content="https://openclaw-d.github.io/sealgrowth/zh/">
 <link rel="canonical" href="https://openclaw-d.github.io/sealgrowth/zh/">
@@ -17,17 +17,22 @@
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/lab.css">
 <script defer src="../assets/lab.js"></script>
+<script defer src="../assets/site.js"></script>
+<script defer src="../assets/story.js"></script>
 </head>
 <body class="lab">
+<canvas id="story" aria-hidden="true"></canvas>
 <header class="nav"><div class="wrap">
 <a href="#top" class="brand"><img src="../assets/seal-mark-192.png" alt="" width="32" height="32"><b>SEAL LAB</b></a>
-<nav><ul><li class="wide-only"><a href="#research">实验</a></li><li><a href="#sponsorship">赞助</a></li><li><a href="#contact">联系</a></li><li><a class="lang" href="../index.html" hreflang="en">English</a></li></ul></nav>
+<nav><ul><li class="wide-only"><a href="#roadmap">研究方向</a></li><li><a href="#sponsorship">赞助</a></li><li><a href="#contact">联系</a></li><li><a class="lang" href="../index.html" hreflang="en">English</a></li></ul></nav>
 </div></header>
 <main id="top">
-<section class="lab-intro"><div class="wrap">
-<div><h1>端侧 AI 研究与开发</h1><p>我们把小模型适配到真实芯片，协同调整模型、固件和硬件，测量设备在有限内存和功耗下能完成什么任务。</p></div>
-<img src="../assets/seal-mark-512.png" alt="" width="200" height="200">
-</div></section>
+<section class="hero" aria-labelledby="h-hero"><div class="wrap">
+<img class="mark" src="../assets/seal-mark-512.png" alt="" width="512" height="512">
+<div><h1 id="h-hero">AI for Science</h1><p class="lede">我们用 AI 推动科学发现，让研究团队能自己运行工具、检验结果、复现实验。SEAL LAB 以新加坡为基地，近期从工业设备和能在设备上独立运行的小模型做起。</p>
+<p class="cta"><a class="btn solid" href="#roadmap">研究方向</a><a class="btn" href="#advisory">项目咨询</a></p></div></div></section>
+<section id="roadmap"><div class="wrap lab-grid"><h2>研究方向</h2><dl class="lab-facts"><div><dt>工业自动化</dt><dd>我们希望先与焊接厂做一次换型试验。由师傅确认模型建议的调机参数，记录从停线到首件合格的用时，同时比较废品和返工情况。工业项目收入将用于积累科研算力。</dd></div><div><dt>开放工程工具</dt><dd>我们计划公开自研框架的源码和测试方法，让另一支团队可以在另一台设备上复验同一个结果。</dd></div><div><dt>绿洲世界模型</dt><dd>长期研究问题是，人和自主智能体如何在一个持续运行的模拟世界中共同生活、协作。</dd></div></dl></div></section>
+<div class="stage" data-act="2" data-labels="市场需求|商业模式|资本效率|竞争壁垒|执行能力|投资回报" aria-hidden="true"></div>
 <section id="research"><div class="wrap lab-grid">
 <header><p class="lab-status">拟开展实验</p><h2>离线关键词识别</h2><p>关掉无线连接后，一台随身录音盒能否在嘈杂的房间里可靠地识别一条短指令？</p></header>
 <div><dl class="lab-facts"><div><dt>候选硬件</dt><dd>Seeed Studio XIAO ESP32S3 Sense 和配套麦克风。单套原型的预算目标为 20 美元，含必需传感器。</dd></div>
@@ -35,9 +40,15 @@
 <div><dt>准备测什么</dt><dd>漏识别的指令、每小时误触发次数、响应延迟、峰值内存和工作电流。板端实测数据待取得。</dd></div></dl>
 <p class="lab-links"><a href="https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html">开发板规格</a> · <a href="https://wiki.seeedstudio.com/xiao_esp32s3_keyword_spotting/">厂商参考实现</a></p></div>
 </div></section>
+<div class="stage" data-act="3" aria-hidden="true"></div>
 <section id="reproduce"><div class="wrap lab-grid"><h2>复现实验</h2><p>我们尽可能随每次实验开放固件、模型配置、物料清单和测试步骤。每项结果注明板卡版本、测试条件和已知局限。样本或模型有分发限制时，说明合法取得的方式。</p></div></section>
+<div class="stage" data-act="4" aria-hidden="true"></div>
 <section id="sponsorship"><div class="wrap lab-grid"><h2>研究赞助</h2><p>SEAL LAB 接受经费、板卡、样片和仪器借用。双方约定测试问题与交付物，发布结果时披露支持来源。实验室独立决定如何测试、发表哪些发现，包括不利结果。我们不接受投资。赞助不附带股权、治理权、保本收益、回购或地域返投义务。</p></div></section>
-<section id="advisory"><div class="wrap lab-grid"><h2>项目咨询</h2><div><p>增长咨询从需求、商业模式、资本效率、壁垒、执行与回报六方面了解项目。我们关注产品比现有方案多解决了什么，以及竞争者复制同样效果的难度。随身录音盒为虚构案例。</p><p class="lab-links"><a href="advisory.html#cases">查看六维案例</a> · <a href="../review.html?lang=zh">评审工具</a></p></div></div></section>
+<section id="advisory"><div class="wrap"><h2>项目咨询</h2><p class="lede">海豹实验室起步于海豹增长。最初，我们为早期创业者和投资人牵线；走进项目之后，我们更想和工程师一起复验原型。今天，实验室自己做研究，增长咨询沿用当时形成的六维评审方法。</p><p>增长咨询从需求、商业模式、资本效率、壁垒、执行与回报六方面了解项目。我们关注产品比现有方案多解决了什么，以及竞争者复制同样效果的难度。随身录音盒为虚构案例。</p>
+<h3>随身 AI 录音盒 · 虚构案例</h3><div class="rec-case"><aside><h3>情景依据</h3><div data-rec-row="0" ><b>市场需求 · 优秀</b><p>试用者在多次采访中持续携带录音盒。</p></div><div data-rec-row="1" ><b>商业模式 · 正常</b><p>购机附带转写时长，超出后按订阅收费。</p></div><div data-rec-row="2" hidden><b>资本效率 · 正常</b><p>分批生产，上一批接近售罄再下单。</p></div><div data-rec-row="3" ><b>竞争壁垒 · 正常</b><p>同一噪声环境、同一模型下，经过校准的录音盒比手机漏记的词更少。</p></div><div data-rec-row="4" hidden><b>执行能力 · 优秀</b><p>试用者反馈录音中断后丢失。下一版固件加入断点恢复。</p></div><div data-rec-row="5" hidden><b>投资回报 · 正常</b><p>基准情景假设设备持续售出，转写订阅正常续费。</p></div></aside><div class="rec-chart"><svg viewBox="0 0 290 224" role="img" aria-label="随身录音盒六维图: 市场需求 优秀，商业模式 正常，资本效率 正常，竞争壁垒 正常，执行能力 优秀，投资回报 正常"><g fill="none" stroke="#e3e5e7"><polygon points="145,88 165.8,100 165.8,124 145,136 124.2,124 124.2,100"/><polygon points="145,64 186.6,88 186.6,136 145,160 103.4,136 103.4,88"/><polygon points="145,40 207.4,76 207.4,148 145,184 82.6,148 82.6,76" stroke-width="1.2"/><line x1="145" y1="112" x2="145" y2="40"/><line x1="145" y1="112" x2="207.4" y2="76"/><line x1="145" y1="112" x2="207.4" y2="148"/><line x1="145" y1="112" x2="145" y2="184"/><line x1="145" y1="112" x2="82.6" y2="148"/><line x1="145" y1="112" x2="82.6" y2="76"/></g><polygon points="145,40 186.6,88 186.6,136 145,160 82.6,148 103.4,88" fill="#1f1f1f" fill-opacity=".08" stroke="#1f1f1f" stroke-width="1.5" stroke-linejoin="round"/><circle cx="145" cy="40" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="186.6" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="186.6" cy="136" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="145" cy="160" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="82.6" cy="148" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="103.4" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><g font-family="Helvetica Neue,PingFang SC,Arial,sans-serif" font-size="11"><text x="145" y="14" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">市场需求</tspan><tspan x="145" dy="13" fill="#4a4f54">优秀</tspan></text><text x="217.4" y="64" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">商业模式</tspan><tspan x="217.4" dy="13" fill="#4a4f54">正常</tspan></text><text x="217.4" y="152" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">资本效率</tspan><tspan x="217.4" dy="13" fill="#4a4f54">正常</tspan></text><text x="145" y="202" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">竞争壁垒</tspan><tspan x="145" dy="13" fill="#4a4f54">正常</tspan></text><text x="72.6" y="152" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">执行能力</tspan><tspan x="72.6" dy="13" fill="#4a4f54">优秀</tspan></text><text x="72.6" y="64" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">投资回报</tspan><tspan x="72.6" dy="13" fill="#4a4f54">正常</tspan></text></g></svg><p>点选维度查看判断，再点一次回到总览。</p></div><aside><h3>对应判断</h3><div data-rec-row="0" ><b>市场需求 · 优秀</b><p>重复使用说明需求有延续性。下一步和手机录音对照每周使用次数。</p></div><div data-rec-row="1" ><b>商业模式 · 正常</b><p>硬件销售带来首笔收入。用户多常用完时长，决定订阅能否持续。</p></div><div data-rec-row="2" hidden><b>资本效率 · 正常</b><p>小批量减轻库存压力，工厂预付款和云端推理仍占用现金。</p></div><div data-rec-row="3" ><b>竞争壁垒 · 正常</b><p>换一批量产设备复测。竞争者用同款芯片和相同校准预算，能否复制这一优势？</p></div><div data-rec-row="4" hidden><b>执行能力 · 优秀</b><p>团队能定位并修复故障。后续看每百小时录音的失败次数。</p></div><div data-rec-row="5" hidden><b>投资回报 · 正常</b><p>回报取决于进入价格与毛利。测算续费下降、单台成本上升时的结果。</p></div></aside></div>
+<p class="lab-links"><a href="advisory.html?mode=startup#method">企业评审</a> · <a href="advisory.html?mode=personal#personal">个人评审</a> · <a href="../review.html?lang=zh">评审工具</a></p></div></section>
+<div class="stage" data-act="5" aria-hidden="true"></div>
 <section id="contact"><div class="wrap lab-grid"><h2>联系</h2><address><strong>David</strong><br>上海 · 张江人工智能岛<br><a href="mailto:A13007609250@gmail.com">A13007609250@gmail.com</a><br>WeChat · _AGENTS_</address></div></section>
 </main>
+<button type="button" id="story-toggle" class="story-toggle" hidden aria-pressed="false" aria-label="暂停动效" data-label-pause="暂停动效" data-label-play="播放动效"></button>
 </body></html>
