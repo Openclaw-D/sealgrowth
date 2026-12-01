@@ -1,54 +1,167 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https: http://localhost:* http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SEAL LAB · AI for Science</title>
-<meta name="description" content="We build tools for scientific discovery that other teams can run, inspect and reproduce. Based in Singapore, SEAL LAB is starting with industrial equipment and small models that run on the device.">
-<meta property="og:title" content="SEAL LAB · AI for Science">
-<meta property="og:description" content="We build tools for scientific discovery that other teams can run, inspect and reproduce. Based in Singapore, SEAL LAB is starting with industrial equipment and small models that run on the device.">
-<meta property="og:image" content="https://openclaw-d.github.io/sealgrowth/assets/seal-mark-512.png">
-<meta property="og:url" content="https://openclaw-d.github.io/sealgrowth/">
-<link rel="canonical" href="https://openclaw-d.github.io/sealgrowth/">
-<link rel="alternate" hreflang="en" href="https://openclaw-d.github.io/sealgrowth/">
-<link rel="alternate" hreflang="zh-CN" href="https://openclaw-d.github.io/sealgrowth/zh/">
-<link rel="icon" href="assets/seal-mark-192.png">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/lab.css">
-<script defer src="assets/lab.js"></script>
-<script defer src="assets/site.js"></script>
-<script defer src="assets/story.js"></script>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https: http://localhost:* http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEAL LAB · Applied AI and human reasoning</title>
+  <meta name="description" content="SEAL LAB is an independent AI research lab in Singapore. Explore industrial fieldwork, local models of human reasoning, and how people and agents might live together.">
+  <meta property="og:title" content="SEAL LAB · Applied AI and human reasoning">
+  <meta property="og:description" content="SEAL LAB is an independent AI research lab in Singapore. Explore industrial fieldwork, local models of human reasoning, and how people and agents might live together.">
+  <meta property="og:image" content="https://openclaw-d.github.io/sealgrowth/assets/seal-mark-512.png">
+  <meta property="og:url" content="https://openclaw-d.github.io/sealgrowth/">
+  <link rel="canonical" href="https://openclaw-d.github.io/sealgrowth/">
+  <link rel="alternate" hreflang="en" href="https://openclaw-d.github.io/sealgrowth/">
+  <link rel="alternate" hreflang="zh-CN" href="https://openclaw-d.github.io/sealgrowth/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://openclaw-d.github.io/sealgrowth/">
+  <link rel="icon" href="assets/seal-mark-192.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/lab.css">
+  <noscript><style>.lab .rec-case [data-rec-row][hidden]{display:block}.lab .case-instruction{display:none}</style></noscript>
+  <script defer src="assets/lab.js"></script>
+  <script defer src="assets/site.js"></script>
+  <script defer src="assets/story.js"></script>
 </head>
 <body class="lab">
-<canvas id="story" aria-hidden="true"></canvas>
-<header class="nav"><div class="wrap">
-<a href="#top" class="brand"><img src="assets/seal-mark-192.png" alt="" width="32" height="32"><b>SEAL LAB</b></a>
-<nav><ul><li class="wide-only"><a href="#roadmap">Research direction</a></li><li><a href="#sponsorship">Sponsorship</a></li><li><a href="#contact">Contact</a></li><li><a class="lang" href="zh/index.html" hreflang="zh-CN">中文</a></li></ul></nav>
-</div></header>
-<main id="top">
-<section class="hero" aria-labelledby="h-hero"><div class="wrap">
-<img class="mark" src="assets/seal-mark-512.png" alt="" width="512" height="512">
-<div><h1 id="h-hero">AI for Science</h1><p class="lede">We build tools for scientific discovery that other teams can run, inspect and reproduce. Based in Singapore, SEAL LAB is starting with industrial equipment and small models that run on the device.</p>
-<p class="cta"><a class="btn solid" href="#roadmap">Research direction</a><a class="btn" href="#advisory">Project advisory</a></p></div></div></section>
-<section id="roadmap"><div class="wrap lab-grid"><h2>Research direction</h2><dl class="lab-facts"><div><dt>Industrial automation</dt><dd>Our proposed first field test is a welding-machine changeover. An operator reviews the model’s suggested settings. We would record the time from line stop to the first acceptable part, alongside scrap and rework. Industrial project revenue would fund research computing.</dd></div><div><dt>Open engineering tools</dt><dd>We plan to publish our own research frameworks and test procedures so an independent team can repeat an experiment on another machine.</dd></div><div><dt>Oasis world model</dt><dd>Our long-term research question is how people and autonomous agents could live and cooperate in a persistent simulated world.</dd></div></dl></div></section>
-<div class="stage" data-act="2" data-labels="Demand|Business model|Capital efficiency|Moat|Execution|Return" aria-hidden="true"></div>
-<section id="research"><div class="wrap lab-grid">
-<header><p class="lab-status">Proposed experiment</p><h2>Offline keyword recognition</h2><p>Can a pocket recorder recognise a short command in a noisy room with its wireless radios off?</p></header>
-<div><dl class="lab-facts"><div><dt>Candidate hardware</dt><dd>Seeed Studio XIAO ESP32S3 Sense with its microphone. Our prototype budget is US$20 including the required sensors.</dd></div>
-<div><dt>Comparison</dt><dd>Test a reference model, a fine-tuned model and its quantized version on the same hardware and held-out speakers.</dd></div>
-<div><dt>What we will measure</dt><dd>Missed commands, false triggers per hour, response latency, peak RAM and current draw. Device measurements are pending.</dd></div></dl>
-<p class="lab-links"><a href="https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html">Board specifications</a> · <a href="https://wiki.seeedstudio.com/xiao_esp32s3_keyword_spotting/">Manufacturer’s reference implementation</a></p></div>
-</div></section>
-<div class="stage" data-act="3" aria-hidden="true"></div>
-<section id="reproduce"><div class="wrap lab-grid"><h2>Reproduce the experiment</h2><p>We aim to release the firmware, model configuration, bill of materials and test procedure with each experiment. Every result will identify the board revision, test conditions and known limitations. Where a sample or model has sharing restrictions, we will document how to obtain it.</p></div></section>
-<div class="stage" data-act="4" aria-hidden="true"></div>
-<section id="sponsorship"><div class="wrap lab-grid"><h2>Research sponsorship</h2><p>SEAL LAB welcomes funding, boards, chips and equipment loans. We agree on the test question and deliverables, and disclose support with the results. The lab decides how to run the tests and what to publish, including adverse findings. We decline investment. Sponsorship carries no equity, governance rights, guaranteed return, repurchase obligation or regional investment requirement.</p></div></section>
-<section id="advisory"><div class="wrap"><h2>Project advisory</h2><p class="lede">SEAL LAB grew out of SEAL Growth, where we introduced early-stage founders to investors. Working alongside the engineers who built those prototypes led us into experimental research. We still use the six-dimension assessment in our advisory work.</p><p>Growth advisory covers demand, business model, capital efficiency, moat, execution and return. We ask what customers gain over an alternative and what a competitor would need to reproduce that result. The recorder below illustrates how we interpret evidence across the six dimensions.</p>
-<h3>Pocket AI recorder · fictional case</h3><div class="rec-case"><aside><h3>Scenario evidence</h3><div data-rec-row="0" ><b>Demand · Strong</b><p>Interviewers carry the recorder into repeat sessions.</p></div><div data-rec-row="1" ><b>Business model · Normal</b><p>The device price includes transcription; extra hours require a subscription.</p></div><div data-rec-row="2" hidden><b>Capital efficiency · Normal</b><p>Small batches sell before the next production run.</p></div><div data-rec-row="3" ><b>Moat · Normal</b><p>In the same noisy-room test, the calibrated recorder misses fewer words than a phone running the same model.</p></div><div data-rec-row="4" hidden><b>Execution · Strong</b><p>Pilot users flagged missing audio. The next firmware release recovered interrupted recordings.</p></div><div data-rec-row="5" hidden><b>Return · Normal</b><p>The base scenario assumes steady device sales and paid transcription renewals.</p></div></aside><div class="rec-chart"><svg viewBox="0 0 384 224" role="img" aria-label="Pocket recorder assessment: Demand Strong, Business model Normal, Capital efficiency Normal, Moat Normal, Execution Strong, Return Normal"><g fill="none" stroke="#e3e5e7"><polygon points="192,88 212.8,100 212.8,124 192,136 171.2,124 171.2,100"/><polygon points="192,64 233.6,88 233.6,136 192,160 150.4,136 150.4,88"/><polygon points="192,40 254.4,76 254.4,148 192,184 129.6,148 129.6,76" stroke-width="1.2"/><line x1="192" y1="112" x2="192" y2="40"/><line x1="192" y1="112" x2="254.4" y2="76"/><line x1="192" y1="112" x2="254.4" y2="148"/><line x1="192" y1="112" x2="192" y2="184"/><line x1="192" y1="112" x2="129.6" y2="148"/><line x1="192" y1="112" x2="129.6" y2="76"/></g><polygon points="192,40 233.6,88 233.6,136 192,160 129.6,148 150.4,88" fill="#1f1f1f" fill-opacity=".08" stroke="#1f1f1f" stroke-width="1.5" stroke-linejoin="round"/><circle cx="192" cy="40" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="233.6" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="233.6" cy="136" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="192" cy="160" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="129.6" cy="148" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="150.4" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><g font-family="Helvetica Neue,PingFang SC,Arial,sans-serif" font-size="11"><text x="192" y="14" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">Demand</tspan><tspan x="192" dy="13" fill="#4a4f54">Strong</tspan></text><text x="264.4" y="64" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">Business model</tspan><tspan x="264.4" dy="13" fill="#4a4f54">Normal</tspan></text><text x="264.4" y="152" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">Capital efficiency</tspan><tspan x="264.4" dy="13" fill="#4a4f54">Normal</tspan></text><text x="192" y="202" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">Moat</tspan><tspan x="192" dy="13" fill="#4a4f54">Normal</tspan></text><text x="119.6" y="152" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">Execution</tspan><tspan x="119.6" dy="13" fill="#4a4f54">Strong</tspan></text><text x="119.6" y="64" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">Return</tspan><tspan x="119.6" dy="13" fill="#4a4f54">Normal</tspan></text></g></svg><p>Select a dimension to explore it. Select it again for the overview.</p></div><aside><h3>Assessment</h3><div data-rec-row="0" ><b>Demand · Strong</b><p>Repeat use suggests a recurring need. Check weekly use against phone recording.</p></div><div data-rec-row="1" ><b>Business model · Normal</b><p>Hardware can fund acquisition. Renewal depends on how often customers exhaust included hours.</p></div><div data-rec-row="2" hidden><b>Capital efficiency · Normal</b><p>Inventory turns quickly, but deposits and cloud inference still tie up cash.</p></div><div data-rec-row="3" ><b>Moat · Normal</b><p>Test a second production batch. Can a rival match the gain with the same chips and calibration budget?</p></div><div data-rec-row="4" hidden><b>Execution · Strong</b><p>The team can diagnose and ship a fix. Track failures per hundred recording hours.</p></div><div data-rec-row="5" hidden><b>Return · Normal</b><p>Returns depend on entry price and margins. Stress-test slower renewals and a higher unit cost.</p></div></aside></div>
-<p class="lab-links"><a href="advisory.html?mode=startup#method">Startup assessment</a> · <a href="advisory.html?mode=personal#personal">Personal assessment</a> · <a href="review.html?lang=en">Assessment tool</a></p></div></section>
-<div class="stage" data-act="5" aria-hidden="true"></div>
-<section id="contact"><div class="wrap lab-grid"><h2>Contact</h2><address><strong>David</strong><br>Zhangjiang AI Island · Shanghai<br><a href="mailto:A13007609250@gmail.com">A13007609250@gmail.com</a><br>WeChat · _AGENTS_</address></div></section>
-</main>
-<button type="button" id="story-toggle" class="story-toggle" hidden aria-pressed="false" aria-label="Pause motion" data-label-pause="Pause motion" data-label-play="Play motion"></button>
-</body></html>
+  <a class="skip" href="#top">Skip to content</a>
+  <canvas id="story" aria-hidden="true"></canvas>
+  <header class="nav">
+    <div class="wrap">
+      <a href="#top" class="brand" aria-label="SEAL LAB home"><img src="assets/seal-mark-192.png" width="32" height="32" alt=""><b>SEAL LAB</b></a>
+      <nav aria-label="Primary navigation"><ul>
+        <li class="research-nav"><a href="#roadmap">Research</a></li>
+        <li><a href="#advisory">Advisory</a></li>
+        <li class="contact-nav"><a href="#contact">Contact</a></li>
+        <li><a class="lang" href="zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="top" tabindex="-1">
+    <section class="hero" aria-labelledby="h-hero">
+      <div class="wrap">
+        <img class="mark" src="assets/seal-mark-512.png" alt="" width="512" height="512">
+        <div class="hero-copy">
+          <p class="kicker">Independent lab · Singapore</p>
+          <h1 id="h-hero">What makes you change your approach?</h1>
+          <p class="lede">We bring engineers and researchers together to study how people solve problems, test AI on real equipment, and explore how people and agents might live together.</p>
+          <p class="hero-links"><a href="#roadmap" class="primary-link">Explore the lab</a><a href="#research" class="text-link">Read the VAI study</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" aria-labelledby="h-roadmap">
+      <div class="wrap sheet">
+        <h2 id="h-roadmap">Research directions</h2>
+        <dl class="tracks">
+            <div class="track">
+              <dt><span class="track-name">LAB</span><span>Research together</span></dt>
+              <dd>Bring an observation from your own work. We turn it into a test and document what another team would need to repeat it.</dd>
+            </div>
+            <div class="track">
+              <dt><span class="track-name">MONKEY</span><span>Industrial fieldwork</span></dt>
+              <dd>Start with an operator and one machine. Agree on the problem, test a change on site, and measure whether it is worth keeping. <a href="#reproduce">See the field test</a></dd>
+            </div>
+            <div class="track">
+              <dt><span class="track-name">VAI</span><span>Human reasoning</span></dt>
+              <dd>Can a small, local model anticipate when a person will abandon one solution and try another? We start with the steps people actually take. <a href="#research">See the study</a></dd>
+            </div>
+            <div class="track">
+              <dt><span class="track-name">OASIS</span><span>Living with agents</span></dt>
+              <dd>A prototype shared space and a draft charter help us explore how people and agents might set rules together, give consent and retain autonomy.</dd>
+            </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="stage" data-act="2" data-labels="Demand|Business model|Capital efficiency|Moat|Execution|Return" aria-hidden="true"></div>
+
+    <section id="research" aria-labelledby="h-research">
+      <div class="wrap sheet">
+        <header class="section-head">
+          <p class="kicker">VAI · Human reasoning · <time datetime="2026-11-29">29 Nov 2026</time></p>
+          <h2 id="h-research">One more clue, or time to decide?</h2>
+        </header>
+        <div class="study-layout">
+          <div class="research-copy">
+            <p class="lead-copy">In a route-planning task, people could uncover another clue or start choosing a path. We replayed public records locally to see whether a person’s earlier choices helped predict the next one.</p>
+            <h3>What did EEG add?</h3><p>In a separate card-sorting task, we trained on day one and tested on day two. Would the next response after an error be correct? For the 11 people with usable recordings on both days, four-channel EEG did not improve predictions beyond behavior and electrode contact quality.</p>
+            <p class="source-links">Public data <a href="https://github.com/RationalityEnhancement/ComputationalMicroscope/blob/700a3fb61e3b140b57cc64a0516a7d0084469969/data/human/c1.1/mouselab-mdp.csv">Planning data</a><span aria-hidden="true"> · </span><a href="https://github.com/MikeMpapa/CogBeacon-MultiModal_Dataset_for_Cognitive_Fatigue/tree/cc6d8713d431ca6f45816a273a03a84ae4153938">Card-sorting data</a></p>
+          </div>
+          <figure class="score-figure">
+            <figcaption><span>Predicting the next decision</span><small>Log loss · lower is better</small></figcaption>
+            <ul aria-label="Log loss in the local planning replay">
+              <li><div><span>Group history</span><strong>0.624</strong></div><div class="rail" aria-hidden="true"><i style="--amount:62.4%"></i></div></li>
+              <li><div><span>Personal history</span><strong>0.363</strong></div><div class="rail personal" aria-hidden="true"><i style="--amount:36.3%"></i></div></li>
+            </ul>
+            <p>We learned the group pattern from 40 people. For 21 others, we used their first 15 trials to predict their next 15, covering 1,483 decisions.</p>
+          </figure>
+        </div>
+        <div class="next-test"><h3>Next experiment</h3><p>Present the same counterexample now or one move later. On a new problem the next day, can the model predict when a person will switch strategies before they act?</p></div>
+      </div>
+    </section>
+
+    <div class="stage" data-act="3" aria-hidden="true"></div>
+
+    <section id="reproduce" aria-labelledby="h-industry">
+      <div class="wrap sheet">
+        <header class="section-head"><p class="kicker">MONKEY · Proposed field test</p><h2 id="h-industry">How long does a changeover take?</h2></header>
+        <div class="two-col">
+          <p class="lead-copy">On a welding line, a model could suggest settings when the part changes. The operator would review each suggestion. The test starts when the line stops and ends at the first acceptable part.</p>
+          <dl class="measures"><div><dt>Primary measure</dt><dd>Time to the first acceptable part compared with the operator’s current process.</dd></div>
+            <div><dt>Quality checks</dt><dd>Scrap and rework on the same part. Repeat on a second shift to see whether the result holds.</dd></div></dl>
+        </div>
+        <details class="hardware-note">
+          <summary>An earlier edge-AI experiment design</summary>
+          <p>A separate design uses a XIAO ESP32S3 Sense and its microphone to recognize spoken commands offline. The target is US$20 in hardware. Accuracy in noise, latency, memory and current draw still need measurements on the board.</p>
+          <p class="source-links"><a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/">Board specifications</a><span aria-hidden="true"> · </span><a href="https://wiki.seeedstudio.com/xiao_esp32s3_keyword_spotting/">Reference implementation</a></p>
+        </details>
+      </div>
+    </section>
+
+    <div class="stage" data-act="4" aria-hidden="true"></div>
+
+    <section id="advisory" aria-labelledby="h-advisory">
+      <div class="wrap sheet">
+        <header class="section-head"><p class="kicker">Growth advisory</p><h2 id="h-advisory">What decision does this project need to make?</h2></header>
+        <p class="lead-copy advice-intro">Bring a brief or business plan and the decision in front of you. We map the product, customer, costs and available evidence, then agree on the questions that matter before preparing a six-dimension assessment.</p>
+        <div class="case-heading"><h3>Pocket AI recorder</h3><span>Fictional case</span></div>
+        <p class="case-instruction">Select a dimension to read its evidence and judgment. Select it again to return to the overview.</p>
+        <div class="rec-case">
+<aside><h3>Scenario evidence</h3><div data-rec-row="0" data-grade="strong" ><b>Demand · Strong</b><p>Interviewers carry the recorder into repeat sessions.</p></div>
+<div data-rec-row="1" data-grade="normal" ><b>Business model · Normal</b><p>The device price includes transcription; extra hours require a subscription.</p></div>
+<div data-rec-row="2" data-grade="normal" hidden><b>Capital efficiency · Normal</b><p>Small batches sell before the next production run.</p></div>
+<div data-rec-row="3" data-grade="normal" ><b>Moat · Normal</b><p>In the same noisy-room test, the calibrated recorder misses fewer words than a phone running the same model.</p></div>
+<div data-rec-row="4" data-grade="strong" hidden><b>Execution · Strong</b><p>Pilot users flagged missing audio. The next firmware release recovered interrupted recordings.</p></div>
+<div data-rec-row="5" data-grade="normal" hidden><b>Return · Normal</b><p>The base scenario assumes steady device sales and paid transcription renewals.</p></div></aside>
+<div class="rec-chart"><svg viewBox="-8 -4 400 236" role="img" aria-label="Pocket recorder assessment: Demand Strong, Business model Normal, Capital efficiency Normal, Moat Normal, Execution Strong, Return Normal"><g fill="none" stroke="#e3e5e7"><polygon points="192,88 212.8,100 212.8,124 192,136 171.2,124 171.2,100"/><polygon points="192,64 233.6,88 233.6,136 192,160 150.4,136 150.4,88"/><polygon points="192,40 254.4,76 254.4,148 192,184 129.6,148 129.6,76" stroke-width="1.2"/><line x1="192" y1="112" x2="192" y2="40"/><line x1="192" y1="112" x2="254.4" y2="76"/><line x1="192" y1="112" x2="254.4" y2="148"/><line x1="192" y1="112" x2="192" y2="184"/><line x1="192" y1="112" x2="129.6" y2="148"/><line x1="192" y1="112" x2="129.6" y2="76"/></g><polygon points="192,40 233.6,88 233.6,136 192,160 129.6,148 150.4,88" fill="#1f1f1f" fill-opacity=".08" stroke="#1f1f1f" stroke-width="1.5" stroke-linejoin="round"/><circle cx="192" cy="40" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="233.6" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="233.6" cy="136" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="192" cy="160" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="129.6" cy="148" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="150.4" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><g font-family="Helvetica Neue,PingFang SC,Arial,sans-serif" font-size="11"><text x="192" y="14" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">Demand</tspan><tspan x="192" dy="13" fill="#4a4f54">Strong</tspan></text><text x="264.4" y="64" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">Business model</tspan><tspan x="264.4" dy="13" fill="#4a4f54">Normal</tspan></text><text x="264.4" y="152" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">Capital efficiency</tspan><tspan x="264.4" dy="13" fill="#4a4f54">Normal</tspan></text><text x="192" y="202" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">Moat</tspan><tspan x="192" dy="13" fill="#4a4f54">Normal</tspan></text><text x="119.6" y="152" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">Execution</tspan><tspan x="119.6" dy="13" fill="#4a4f54">Strong</tspan></text><text x="119.6" y="64" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">Return</tspan><tspan x="119.6" dy="13" fill="#4a4f54">Normal</tspan></text></g></svg>
+</div>
+<aside><h3>Assessment</h3><div data-rec-row="0" data-grade="strong" ><b>Demand · Strong</b><p>Repeat use suggests a recurring need. Check weekly use against phone recording.</p></div>
+<div data-rec-row="1" data-grade="normal" ><b>Business model · Normal</b><p>Hardware can fund acquisition. Renewal depends on how often customers exhaust included hours.</p></div>
+<div data-rec-row="2" data-grade="normal" hidden><b>Capital efficiency · Normal</b><p>Inventory turns quickly, but deposits and cloud inference still tie up cash.</p></div>
+<div data-rec-row="3" data-grade="normal" ><b>Moat · Normal</b><p>Test a second production batch. Can a rival match the gain with the same chips and calibration budget?</p></div>
+<div data-rec-row="4" data-grade="strong" hidden><b>Execution · Strong</b><p>The team can diagnose and ship a fix. Track failures per hundred recording hours.</p></div>
+<div data-rec-row="5" data-grade="normal" hidden><b>Return · Normal</b><p>Returns depend on entry price and margins. Stress-test slower renewals and a higher unit cost.</p></div></aside>
+</div>
+<p class="lab-links"><a href="advisory.html?mode=startup#method">Startup assessment</a> · <a href="advisory.html?mode=personal#personal">Personal assessment</a> · <a href="review.html?lang=en">Assessment tool</a></p>
+      </div>
+    </section>
+
+    <div class="stage" data-act="5" aria-hidden="true"></div>
+
+    <section id="contact" aria-labelledby="h-contact">
+      <div class="wrap sheet closing">
+        <div id="sponsorship">
+          <h2>Support an experiment</h2><p>We welcome non-equity sponsorship, sample chips, development boards and equipment loans. We agree on the question and deliverables, disclose support, and retain control of testing and publication, including adverse findings.</p>
+        </div>
+        <div>
+          <h2 id="h-contact">Contact the lab</h2><p>For a research collaboration, tell us what you observed and what you could test. For advisory work, tell us which decision is at stake.</p>
+          <address><strong>David · Research</strong><span>Zhangjiang AI Island, Shanghai</span>
+            <a href="mailto:A13007609250@gmail.com">A13007609250@gmail.com</a><span>WeChat · <bdi>_AGENTS_</bdi></span>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+  <button type="button" id="story-toggle" class="story-toggle" hidden aria-pressed="false" aria-label="Pause motion" data-label-pause="Pause motion" data-label-play="Play motion"></button>
+</body>
+</html>
