@@ -2,166 +2,94 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https: http://localhost:* http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>海豹实验室 SEAL LAB · 应用 AI 与人类判断</title>
-  <meta name="description" content="海豹实验室 SEAL LAB 是一家位于新加坡的独立 AI 研究实验室。我们研究工业现场、人的解题方式，以及人与智能体如何共同生活。">
-  <meta property="og:title" content="海豹实验室 SEAL LAB · 应用 AI 与人类判断">
-  <meta property="og:description" content="海豹实验室 SEAL LAB 是一家位于新加坡的独立 AI 研究实验室。我们研究工业现场、人的解题方式，以及人与智能体如何共同生活。">
-  <meta property="og:image" content="https://openclaw-d.github.io/sealgrowth/assets/seal-mark-512.png">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#121112">
+  <title>V字仇杀队 · 银幕回望</title>
+  <meta name="description" content="面具、窗边的玫瑰、瓦莱丽的信，还有十一月五日的伦敦。用五幅画面重访《V字仇杀队》。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="V字仇杀队 · 银幕回望">
+  <meta property="og:description" content="面具、窗边的玫瑰、瓦莱丽的信，还有十一月五日的伦敦。用五幅画面重访《V字仇杀队》。">
   <meta property="og:url" content="https://openclaw-d.github.io/sealgrowth/zh/">
+  <meta property="og:image" content="https://openclaw-d.github.io/sealgrowth/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="一束银光照亮了 V 的宽檐黑帽和象牙色面具。">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://openclaw-d.github.io/sealgrowth/zh/">
   <link rel="alternate" hreflang="en" href="https://openclaw-d.github.io/sealgrowth/">
   <link rel="alternate" hreflang="zh-CN" href="https://openclaw-d.github.io/sealgrowth/zh/">
   <link rel="alternate" hreflang="x-default" href="https://openclaw-d.github.io/sealgrowth/">
-  <link rel="icon" href="../assets/seal-mark-192.png">
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/lab.css">
-  <noscript><style>.lab .rec-case [data-rec-row][hidden]{display:block}.lab .case-instruction{display:none}</style></noscript>
-  <script defer src="../assets/lab.js"></script>
-  <script defer src="../assets/site.js"></script>
-  <script defer src="../assets/story.js"></script>
+  <link rel="icon" type="image/png" href="../assets/mask-icon.png">
+  <link rel="apple-touch-icon" href="../assets/mask-icon.png">
+  <link rel="stylesheet" href="../assets/film.css">
+  <script src="../assets/gallery.js" defer></script>
 </head>
-<body class="lab">
-  <a class="skip" href="#top">跳到正文</a>
-  <canvas id="story" aria-hidden="true"></canvas>
-  <header class="nav">
-    <div class="wrap">
-      <a href="#top" class="brand" aria-label="SEAL LAB 首页"><img src="../assets/seal-mark-192.png" width="32" height="32" alt=""><b>SEAL LAB</b></a>
-      <nav aria-label="主导航"><ul>
-        <li class="research-nav"><a href="#roadmap">研究</a></li>
-        <li><a href="#advisory">咨询</a></li>
-        <li class="contact-nav"><a href="#contact">联系</a></li>
-        <li><a class="lang" href="../index.html" hreflang="en" lang="en">EN</a></li>
-      </ul></nav>
-    </div>
+<body>
+  <a class="skip" href="#scenes">跳到电影画面</a>
+  <header class="mast">
+    <nav class="measure nav" aria-label="主导航">
+      <a class="home" href="#opening" aria-label="回到片头"><span class="monogram" aria-hidden="true">V</span><span>字仇杀队</span></a>
+      <div class="nav-links"><a href="#scenes">电影片刻</a><a class="language" href="../" hreflang="en" lang="en">EN</a></div>
+    </nav>
   </header>
-  <main id="top" tabindex="-1">
-    <section class="hero" aria-labelledby="h-hero">
-      <div class="wrap">
-        <img class="mark" src="../assets/seal-mark-512.png" alt="" width="512" height="512">
-        <div class="hero-copy">
-          <p class="kicker">独立实验室 · 新加坡</p>
-          <h1 id="h-hero">什么会让你换一种解法？</h1>
-          <p class="lede">我们与工程师、研究者一起，观察人如何解决问题，在真实设备上检验 AI，也探索人与智能体共同生活的可能。</p>
-          <p class="hero-links"><a href="#roadmap" class="primary-link">了解实验室</a><a href="#research" class="text-link">阅读 VAI 研究</a></p>
+  <main>
+    <section class="cover" id="opening" aria-labelledby="film-title">
+      <picture class="cover-art"><source media="(orientation: portrait)" srcset="../assets/mask-mobile.webp"><img src="../assets/mask.webp" width="1672" height="941" alt="一束银光照亮了 V 的宽檐黑帽和象牙色面具。" fetchpriority="high"></picture>
+      <div class="measure cover-inner"><div class="cover-copy">
+        <p class="credit"><span>2006</span><span class="divider" aria-hidden="true"></span><span>James McTeigue</span></p>
+        <h1 id="film-title" aria-label="V字仇杀队">V<span class="zh-film">字仇杀队</span></h1>
+        <p class="intro" id="caption-mask">那一夜，伊薇跟着一个戴面具的陌生人，登上了伦敦的屋顶。</p>
+        <div class="cover-links">
+          <a class="watch" href="https://www.youtube.com/watch?v=T0Z5Pkhi9bA" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>观看华纳官方片头</a>
+          <a class="view-mask" href="../assets/mask.webp" data-frame="mask" data-trailer-second="75" data-title="面具" data-alt="一束银光照亮了 V 的宽檐黑帽和象牙色面具。" aria-describedby="caption-mask">放大画面 <span aria-hidden="true">↗</span></a>
         </div>
-      </div>
+      </div></div>
     </section>
-
-    <section id="roadmap" aria-labelledby="h-roadmap">
-      <div class="wrap sheet">
-        <h2 id="h-roadmap">研究方向</h2>
-        <dl class="tracks">
-            <div class="track">
-              <dt><span class="track-name">LAB</span><span>共同研究</span></dt>
-              <dd>从你在工作中亲眼观察到的问题出发，一起设计实验，记录其他团队复验所需的条件和步骤。</dd>
-            </div>
-            <div class="track">
-              <dt><span class="track-name">MONKEY</span><span>工业现场</span></dt>
-              <dd>从一位操作员和一台设备开始。共同界定问题，到现场试一项改动，衡量它是否值得保留。 <a href="#reproduce">查看现场测试设计</a></dd>
-            </div>
-            <div class="track">
-              <dt><span class="track-name">VAI</span><span>人如何推理</span></dt>
-              <dd>本地运行的小模型，能否预测一个人何时会放下原来的解法、尝试另一种方法？我们从人实际采取的步骤开始。 <a href="#research">查看研究记录</a></dd>
-            </div>
-            <div class="track">
-              <dt><span class="track-name">OASIS</span><span>与智能体共生</span></dt>
-              <dd>通过共享空间原型和宪章草案，研究人与智能体如何共同制定规则、表达同意，并保有各自的自主性。</dd>
-            </div>
-        </dl>
-      </div>
-    </section>
-
-    <div class="stage" data-act="2" data-labels="市场需求|商业模式|资本效率|竞争壁垒|执行能力|投资回报" aria-hidden="true"></div>
-
-    <section id="research" aria-labelledby="h-research">
-      <div class="wrap sheet">
-        <header class="section-head">
-          <p class="kicker">VAI · 人的推理 · <time datetime="2026-11-29">2026 年 11 月 29 日</time></p>
-          <h2 id="h-research"><span class="phrase">再看一条线索，</span><wbr><span class="phrase">还是现在选路？</span></h2>
-        </header>
-        <div class="study-layout">
-          <div class="research-copy">
-            <p class="lead-copy">在一道路径规划题中，参与者可以多看一条线索，也可以开始选路。我们在本地重放公开记录，检验一个人先前的选择能否帮助预测下一步。</p>
-            <h3>脑电多提供了什么信息？</h3><p>在另一项卡片分类任务中，我们用第一天的记录训练，第二天检验一个人答错后，下一轮能否答对。11 人在两天都有可用记录。在行为和电极接触质量的基础上加入四通道脑电，未见预测改善。</p>
-            <p class="source-links">公开数据 <a href="https://github.com/RationalityEnhancement/ComputationalMicroscope/blob/700a3fb61e3b140b57cc64a0516a7d0084469969/data/human/c1.1/mouselab-mdp.csv">路径规划数据</a><span aria-hidden="true"> · </span><a href="https://github.com/MikeMpapa/CogBeacon-MultiModal_Dataset_for_Cognitive_Fatigue/tree/cc6d8713d431ca6f45816a273a03a84ae4153938">卡片分类数据</a></p>
-          </div>
-          <figure class="score-figure">
-            <figcaption><span>预测下一步选择</span><small>对数损失 · 越低越好</small></figcaption>
-            <ul aria-label="本地路径规划实验的对数损失">
-              <li><div><span>群体历史</span><strong>0.624</strong></div><div class="rail" aria-hidden="true"><i style="--amount:62.4%"></i></div></li>
-              <li><div><span>个人历史</span><strong>0.363</strong></div><div class="rail personal" aria-hidden="true"><i style="--amount:36.3%"></i></div></li>
-            </ul>
-            <p>先用 40 人的记录学习群体规律。对另外 21 人，各取前 15 轮校准，预测随后 15 轮，共评估 1,483 次选择。</p>
-          </figure>
-        </div>
-        <div class="next-test"><h3>下一项实验</h3><p>把同一个反例立即给出，或推迟一步再给。第二天换一道新题，模型能否在人采取行动前，预测他什么时候会改变解法？</p></div>
-      </div>
-    </section>
-
-    <div class="stage" data-act="3" aria-hidden="true"></div>
-
-    <section id="reproduce" aria-labelledby="h-industry">
-      <div class="wrap sheet">
-        <header class="section-head"><p class="kicker">MONKEY · 拟开展的现场测试</p><h2 id="h-industry">一次设备换型要多久？</h2></header>
-        <div class="two-col">
-          <p class="lead-copy">焊接线更换工件时，模型可提出参数建议，由操作员逐项确认。测试从停线那一刻开始，到第一件合格品产出为止。</p>
-          <dl class="measures"><div><dt>主指标</dt><dd>与操作员现行流程相比，产出第一件合格品所需的时间。</dd></div>
-            <div><dt>质量复核</dt><dd>记录同一种工件的废品和返工情况，再换一个班次复测。</dd></div></dl>
-        </div>
-        <details class="hardware-note">
-          <summary>早期端侧 AI 实验设计</summary>
-          <p>另一项设计使用 XIAO ESP32S3 Sense 及其麦克风离线识别语音指令，单套硬件预算目标为 20 美元。噪声下的准确率、延迟、内存和电流均待板端实测。</p>
-          <p class="source-links"><a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/">开发板规格</a><span aria-hidden="true"> · </span><a href="https://wiki.seeedstudio.com/xiao_esp32s3_keyword_spotting/">参考实现</a></p>
-        </details>
-      </div>
-    </section>
-
-    <div class="stage" data-act="4" aria-hidden="true"></div>
-
-    <section id="advisory" aria-labelledby="h-advisory">
-      <div class="wrap sheet">
-        <header class="section-head"><p class="kicker">增长咨询</p><h2 id="h-advisory">眼下，这个项目要做什么决定？</h2></header>
-        <p class="lead-copy advice-intro">带上一份项目简介或商业计划书，以及眼前要做的决定。我们先梳理产品、客户、成本和已有证据，讨论哪些问题最值得验证，再据此整理六维评审。</p>
-        <div class="case-heading"><h3>随身 AI 录音盒</h3><span>虚构案例</span></div>
-        <p class="case-instruction">点选一个维度，对照证据与判断。再次点选即可返回总览。</p>
-        <div class="rec-case">
-<aside><h3>情景依据</h3><div data-rec-row="0" data-grade="strong" ><b>市场需求 · 优秀</b><p>试用者在多次采访中持续携带录音盒。</p></div>
-<div data-rec-row="1" data-grade="normal" ><b>商业模式 · 正常</b><p>购机附带转写时长，超出后按订阅收费。</p></div>
-<div data-rec-row="2" data-grade="normal" hidden><b>资本效率 · 正常</b><p>分批生产，上一批接近售罄再下单。</p></div>
-<div data-rec-row="3" data-grade="normal" ><b>竞争壁垒 · 正常</b><p>同一噪声环境、同一模型下，经过校准的录音盒比手机漏记的词更少。</p></div>
-<div data-rec-row="4" data-grade="strong" hidden><b>执行能力 · 优秀</b><p>试用者反馈录音中断后丢失。下一版固件加入断点恢复。</p></div>
-<div data-rec-row="5" data-grade="normal" hidden><b>投资回报 · 正常</b><p>基准情景假设设备持续售出，转写订阅正常续费。</p></div></aside>
-<div class="rec-chart"><svg viewBox="-8 -4 306 236" role="img" aria-label="随身录音盒六维图: 市场需求 优秀，商业模式 正常，资本效率 正常，竞争壁垒 正常，执行能力 优秀，投资回报 正常"><g fill="none" stroke="#e3e5e7"><polygon points="145,88 165.8,100 165.8,124 145,136 124.2,124 124.2,100"/><polygon points="145,64 186.6,88 186.6,136 145,160 103.4,136 103.4,88"/><polygon points="145,40 207.4,76 207.4,148 145,184 82.6,148 82.6,76" stroke-width="1.2"/><line x1="145" y1="112" x2="145" y2="40"/><line x1="145" y1="112" x2="207.4" y2="76"/><line x1="145" y1="112" x2="207.4" y2="148"/><line x1="145" y1="112" x2="145" y2="184"/><line x1="145" y1="112" x2="82.6" y2="148"/><line x1="145" y1="112" x2="82.6" y2="76"/></g><polygon points="145,40 186.6,88 186.6,136 145,160 82.6,148 103.4,88" fill="#1f1f1f" fill-opacity=".08" stroke="#1f1f1f" stroke-width="1.5" stroke-linejoin="round"/><circle cx="145" cy="40" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="186.6" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="186.6" cy="136" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="145" cy="160" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><circle cx="82.6" cy="148" r="5" fill="#2E8B3E" stroke="#fff" stroke-width="1.5"/><circle cx="103.4" cy="88" r="5" fill="#F2C200" stroke="#fff" stroke-width="1.5"/><g font-family="Helvetica Neue,PingFang SC,Arial,sans-serif" font-size="11"><text x="145" y="14" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">市场需求</tspan><tspan x="145" dy="13" fill="#4a4f54">优秀</tspan></text><text x="217.4" y="64" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">商业模式</tspan><tspan x="217.4" dy="13" fill="#4a4f54">正常</tspan></text><text x="217.4" y="152" text-anchor="start"><tspan font-weight="600" fill="#1f1f1f">资本效率</tspan><tspan x="217.4" dy="13" fill="#4a4f54">正常</tspan></text><text x="145" y="202" text-anchor="middle"><tspan font-weight="600" fill="#1f1f1f">竞争壁垒</tspan><tspan x="145" dy="13" fill="#4a4f54">正常</tspan></text><text x="72.6" y="152" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">执行能力</tspan><tspan x="72.6" dy="13" fill="#4a4f54">优秀</tspan></text><text x="72.6" y="64" text-anchor="end"><tspan font-weight="600" fill="#1f1f1f">投资回报</tspan><tspan x="72.6" dy="13" fill="#4a4f54">正常</tspan></text></g></svg>
-</div>
-<aside><h3>对应判断</h3><div data-rec-row="0" data-grade="strong" ><b>市场需求 · 优秀</b><p>重复使用说明需求有延续性。下一步和手机录音对照每周使用次数。</p></div>
-<div data-rec-row="1" data-grade="normal" ><b>商业模式 · 正常</b><p>硬件销售带来首笔收入。用户多常用完时长，决定订阅能否持续。</p></div>
-<div data-rec-row="2" data-grade="normal" hidden><b>资本效率 · 正常</b><p>小批量减轻库存压力，工厂预付款和云端推理仍占用现金。</p></div>
-<div data-rec-row="3" data-grade="normal" ><b>竞争壁垒 · 正常</b><p>换一批量产设备复测。竞争者用同款芯片和相同校准预算，能否复制这一优势？</p></div>
-<div data-rec-row="4" data-grade="strong" hidden><b>执行能力 · 优秀</b><p>团队能定位并修复故障。后续看每百小时录音的失败次数。</p></div>
-<div data-rec-row="5" data-grade="normal" hidden><b>投资回报 · 正常</b><p>回报取决于进入价格与毛利。测算续费下降、单台成本上升时的结果。</p></div></aside>
-</div>
-<p class="lab-links"><a href="advisory.html?mode=startup#method">企业评审</a> · <a href="advisory.html?mode=personal#personal">个人评审</a> · <a href="../review.html?lang=zh">评审工具</a></p>
-      </div>
-    </section>
-
-    <div class="stage" data-act="5" aria-hidden="true"></div>
-
-    <section id="contact" aria-labelledby="h-contact">
-      <div class="wrap sheet closing">
-        <div id="sponsorship">
-          <h2>赞助一项实验</h2><p>我们接受非股权性质的经费赞助、芯片样片、开发板和设备借用。双方约定研究问题与交付物，公开披露支持来源。测试和发表由实验室独立决定，结果不理想时也如实呈现。</p>
-        </div>
-        <div>
-          <h2 id="h-contact">联系实验室</h2><p>研究合作可以从你观察到的问题和能够验证的想法谈起。项目咨询可以从眼前要做的决定谈起。</p>
-          <address><strong>David · 研究</strong><span>上海 · 张江人工智能岛</span>
-            <a href="mailto:A13007609250@gmail.com">A13007609250@gmail.com</a><span>微信 · <bdi>_AGENTS_</bdi></span>
-          </address>
-        </div>
+    <section class="measure scenes" id="scenes" aria-labelledby="scenes-title">
+      <h2 id="scenes-title">电影片刻</h2>
+      <div class="contact-sheet">
+        <figure class="still" id="roses">
+          <a class="frame-link" href="../assets/roses.webp" data-frame="roses" data-trailer-second="102" data-title="窗边的玫瑰" aria-labelledby="title-roses" aria-describedby="caption-roses">
+            <img src="../assets/roses-small.webp" srcset="../assets/roses-small.webp 760w, ../assets/roses.webp 1672w" sizes="(max-width: 650px) 100vw, (max-width: 1500px) 54vw, 820px" width="1672" height="941" loading="lazy" decoding="async" alt="雨水沿着窗玻璃滑落，红玫瑰旁映着两个女人的身影。">
+          </a>
+          <figcaption><h3 id="title-roses">窗边的玫瑰</h3><p id="caption-roses">露丝把玫瑰种在窗边，瓦莱丽一直记得屋里的花香。</p></figcaption>
+        </figure>
+        <figure class="still" id="letter">
+          <a class="frame-link" href="../assets/letter.webp" data-frame="letter" data-trailer-second="53" data-title="瓦莱丽的信" aria-labelledby="title-letter" aria-describedby="caption-letter">
+            <img src="../assets/letter-small.webp" srcset="../assets/letter-small.webp 760w, ../assets/letter.webp 1672w" sizes="(max-width: 650px) 100vw, (max-width: 1500px) 54vw, 820px" width="1672" height="941" loading="lazy" decoding="async" alt="牢房的微光里，短发的伊薇用双手展开一张写着字的薄纸。">
+          </a>
+          <figcaption><h3 id="title-letter">瓦莱丽的信</h3><p id="caption-letter">伊薇从牢房的墙缝里取出一封信。写信的人曾是一名演员。</p></figcaption>
+        </figure>
+        <figure class="still" id="dance">
+          <a class="frame-link" href="../assets/dance.webp" data-frame="dance" data-title="最后一支舞" aria-labelledby="title-dance" aria-describedby="caption-dance">
+            <img src="../assets/dance-small.webp" srcset="../assets/dance-small.webp 760w, ../assets/dance.webp 1672w" sizes="(max-width: 650px) 100vw, (max-width: 1500px) 54vw, 820px" width="1672" height="941" loading="lazy" decoding="async" alt="暗影画廊里，灯光沿着老式点唱机的弧形玻璃泛开。">
+          </a>
+          <figcaption><h3 id="title-dance">最后一支舞</h3><p id="caption-dance">伊薇回到暗影画廊。点唱机响起，两个人还有一首歌的时间。</p></figcaption>
+        </figure>
+        <figure class="still" id="november">
+          <a class="frame-link" href="../assets/november.webp" data-frame="november" data-trailer-second="108" data-title="十一月五日" aria-labelledby="title-november" aria-describedby="caption-november">
+            <img src="../assets/november-small.webp" srcset="../assets/november-small.webp 760w, ../assets/november.webp 1672w" sizes="(max-width: 650px) 100vw, (max-width: 1500px) 54vw, 820px" width="1672" height="941" loading="lazy" decoding="async" alt="威斯敏斯特上空绽开银白烟火，街上的人放低面具，抬头望向夜空。">
+          </a>
+          <figcaption><h3 id="title-november">十一月五日</h3><p id="caption-november">烟火照亮伦敦。镜头转向人群，一个个面具被轻轻摘下。</p></figcaption>
+        </figure>
       </div>
     </section>
   </main>
-  <button type="button" id="story-toggle" class="story-toggle" hidden aria-pressed="false" aria-label="暂停动效" data-label-pause="暂停动效" data-label-play="播放动效"></button>
+  <footer class="measure colophon">
+    <span>独立影迷致敬 · AI 原创画面</span>
+    <a href="https://www.fathomentertainment.com/releases/v-for-vendetta/" target="_blank" rel="noopener noreferrer">影片资料 <span aria-hidden="true">↗</span></a>
+  </footer>
+  <dialog id="viewer" aria-label="大图浏览">
+    <div class="viewer-inner">
+      <button class="close" type="button" aria-label="关闭大图" autofocus><span aria-hidden="true">×</span></button>
+      <figure class="projection">
+        <img id="projected" alt="">
+        <figcaption class="viewer-caption" aria-live="polite" aria-atomic="true"><h2 id="shot-title"></h2><p id="shot-caption"></p><a id="trailer-cue" hidden target="_blank" rel="noopener noreferrer">官方周年预告 <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+      <div class="controls"><button class="prev" type="button" aria-label="上一幅">←</button><output id="counter" aria-hidden="true"></output><button class="next" type="button" aria-label="下一幅">→</button></div>
+    </div>
+  </dialog>
 </body>
 </html>
